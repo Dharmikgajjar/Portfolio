@@ -35,3 +35,8 @@ Details: Rather than using a typical boring form with static boxes, I built a co
 What it does: Wraps up the site at the bottom.
 
 Details: Keeps things clean with my name, title, simple social media links (GitHub, LinkedIn, Twitter/X), and a quick copyright note.
+
+[portfolio video.zip](https://github.com/user-attachments/files/30636943/portfolio.video.zip)
+
+
+
