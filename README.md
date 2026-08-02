@@ -4,7 +4,7 @@
 <img width="1900" height="370" alt="footer" src="https://github.com/user-attachments/assets/eb3a17fc-5e22-4294-99f0-863bb2f93152" />
 
 
-<b>What I Built: Portfolio Overview</b>
+>>>>>>>>>>>>>>>>>>>>>>>>>><b>What I Built: Portfolio Overview</b><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 1. Header (Header.jsx)
 What it does: Serves as the primary navigation bar across the top of the page.
 
