@@ -2,6 +2,9 @@
 <img width="1905" height="679" alt="work" src="https://github.com/user-attachments/assets/5ee2a184-8551-4aea-aa55-1ff8ad085b6c" />
 <img width="1903" height="880" alt="contact" src="https://github.com/user-attachments/assets/2d8bc939-e18e-48da-a2ef-64dca6f94e7f" />
 <img width="1900" height="370" alt="footer" src="https://github.com/user-attachments/assets/eb3a17fc-5e22-4294-99f0-863bb2f93152" />
+
+
+<b>What I Built: Portfolio Overview</b>
 1. Header (Header.jsx)
 What it does: Serves as the primary navigation bar across the top of the page.
 
