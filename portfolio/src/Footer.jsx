@@ -13,13 +13,13 @@ const Footer = () => {
         
       
         <div className="d-flex justify-content-center gap-3 mb-4">
-          <a href="https://github.com/Dharmikgajjar" target="_blank" rel="noreferrer" className="social-link">
+          <a href="https://github.com/Dharmikgajjar" target="_blank"  className="social-link">
             <i className="bi bi-github"></i>
           </a>
-          <a href="https://linkedin.com/in/Dharmikgajjar" target="_blank" rel="noreferrer" className="social-link">
+          <a href="https://linkedin.com/in/Dharmikgajjar" target="_blank"  className="social-link">
             <i className="bi bi-linkedin"></i>
           </a>
-          <a href="https://twitter.com/Dharmikgajjar" target="_blank" rel="noreferrer" className="social-link">
+          <a href="https://twitter.com/Dharmikgajjar" target="_blank"  className="social-link">
             <i className="bi bi-twitter-x"></i>
           </a>
         </div>
