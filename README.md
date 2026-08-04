@@ -38,5 +38,8 @@ Details: Keeps things clean with my name, title, simple social media links (GitH
 
 [portfolio video.zip](https://github.com/user-attachments/files/30636943/portfolio.video.zip)
 
+portfolio explanation link 
+https://drive.google.com/drive/folders/1mcdqusymYqsyWbxNP7s9a4eIzkWAhgK2?usp=sharing
+
 
 
